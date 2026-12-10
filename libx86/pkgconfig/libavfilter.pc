@@ -5,9 +5,9 @@ includedir=${prefix}/include
 
 Name: libavfilter
 Description: FFmpeg audio/video filtering library
-Version: 12.1.102
+Version: 12.1.103
 Requires: 
-Requires.private: libswscale >= 10.1.102, libavformat >= 63.1.102, libavcodec >= 63.1.102, libswresample >= 7.1.102, libavutil >= 61.1.102
+Requires.private: libswscale >= 10.1.103, libavformat >= 63.1.103, libavcodec >= 63.1.103, libswresample >= 7.1.103, libavutil >= 61.1.103
 Conflicts:
 Libs: -L${libdir}  -lavfilter 
 Cflags: -I${includedir}

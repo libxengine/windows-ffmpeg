@@ -5,9 +5,9 @@ includedir=${prefix}/include
 
 Name: libswscale
 Description: FFmpeg image rescaling library
-Version: 10.1.102
+Version: 10.1.103
 Requires: 
-Requires.private: libavutil >= 61.1.102
+Requires.private: libavutil >= 61.1.103
 Conflicts:
 Libs: -L${libdir}  -lswscale 
 Cflags: -I${includedir}
